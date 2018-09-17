@@ -1,4 +1,4 @@
-Welcome to the [[Atmosphère]] Wiki!
+Welcome to the [[Atmosphère|https://github.com/Atmosphere-NX/Atmosphere]] Wiki!
 
 ***
 
