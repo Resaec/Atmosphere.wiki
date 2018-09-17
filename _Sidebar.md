@@ -4,6 +4,6 @@
 * [[Components]]
   * [[Exosphère]]
   * [[Fusée]]
-  * [[Stratosphére]]
+  * [[Stratosphère]]
   * [[Thermosphère]]
-  * [[Troposphére]]
+  * [[Troposphère]]
