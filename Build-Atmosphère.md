@@ -1,1 +1,1 @@
-Don't do it, its not finished yet.
+Don't do it, it's not finished yet.
