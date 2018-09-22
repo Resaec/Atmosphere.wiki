@@ -10,7 +10,7 @@ Fusée-Primary is the initial payload to be send to a Tegra X1 RCM vulnerable Sw
 
 The RCM payload (fusee-primary.bin) is limited in size. The solution is to first push a smaller payload which then prepares the device and loads the second stage, Fusée-Secondary, from the SD.
 
-For configuration it reads the BCT.ini file from SD.
+For configuration it reads the [[BCT.ini]] file from SD.
 
 ## **Fusée-Secondary**
 Fusée-Secondary (fusee-secondary.bin) is responsible for preparing the Switch hardware for later running environments.
