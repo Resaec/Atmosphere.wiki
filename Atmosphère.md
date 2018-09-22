@@ -1,5 +1,5 @@
 # Atmosphère
-Atmosphere consists of multiple components (see Sidebar), each of which replaces/modifies a different component of the system.
+Atmosphère consists of multiple components (see sidebar), each of which replaces/modifies a different component of the system.
 * [[Exosphère]] - TrustZone/Secure Monitor reimplementation, allowing modifications to core security functions
 * [[Fusée]] - Custom bootloader, loading the system with modifications
 * [[Stratosphère]] - Custom sysmodules, containing most of the current functionality such as LayeredFS. Contains early-stage customization support, with third-part functionality like custom music.
