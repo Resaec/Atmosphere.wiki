@@ -1,5 +1,5 @@
 # BCT.ini
-is the configuration file for [[Fusée]] stage 1 and 2. It is read by fusee-primary.bin to setup and boot fusee-secondary.bin as well as in fusee-secondary.bin (nxboot) to configure [[Exosphère]].
+BCT.ini is the configuration file used by [[Fusée]] stage 1 and 2. It is read by fusee-primary.bin to setup and boot fusee-secondary.bin as well as in fusee-secondary.bin (nxboot) to configure [[Exosphère]] or to specify the enivonment it should boot.
 
 ## Configuration
 This file is located at the root of your SD.
@@ -12,10 +12,11 @@ stage2_entrypoint = 0xF0000000
 [exosphere]
 target_firmware = X
 ```
-`target_firmware` is the OFW major version. Replace the `X` according to the following list.
+`target_firmware` is the OFW major version. Add this line and replace the `X` according to the following list if you have trouble booting past the FW detection.
 ```
 1.0.0 1
 2.X.X 2
 ...
 ```
 This file is also used to make Fusée chainload other environments.
+TODO: Add configuration
