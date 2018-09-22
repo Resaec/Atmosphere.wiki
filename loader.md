@@ -1,0 +1,2 @@
+# loader
+Loader is a module that enables modifying the code of binaries not stored inside the kernel. Thus, it is essential to Atmosphère, enabling modifications to more than the 5 modules stored inside the kernel.
