@@ -1,9 +1,9 @@
 # Fusée
-is split into two parts.
+Fusée is the bootloader, and is split into two parts.
 
-This is due to the way CFW booted currently, namely the [TegraX1 RCM-Vuln](https://nvidia.custhelp.com/app/answers/detail/a_id/4660/~/security-notice%3A-nvidia-tegra-rcm-vulnerability). This only allows a payload of limited size to be send to the device.
+This is due to the way CFW booted currently, namely the [Tegra X1 RCM vulnerability](https://nvidia.custhelp.com/app/answers/detail/a_id/4660/~/security-notice%3A-nvidia-tegra-rcm-vulnerability), also known as Fusée Gelée. This only allows a payload of limited size to be send to the device.
 
-Fusée replaces Nintendo's Package1loader/NX Bootloader.
+Fusée replaces Nintendo's Package1loader/bootloader.
 
 ## **Fusée-Primary**
 [[Fusée-Primary]] is the initial payload to be send to a TegraX1 RCM vulnerable Switch.
