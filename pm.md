@@ -1,4 +1,4 @@
 # pm
-(process manager) is a reimplementation of Nintendos own pm.
+PM (process manager) is a reimplementation of the system's original process manager.
 
-Changes include the ability to control and change permissions for selected processes.
+It allows controlling and changing permissions for selected processes.
