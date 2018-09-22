@@ -1,12 +1,10 @@
 # Building Atmosphère
-Don't do it, it's not finished yet.
-
-Intentionally bad for now...
+Building Atmosphère is similar to building other Fusée Gelée payloads. 
 
 ## Linux
 ### preparation
-* setup build environment
-* setup DEVKITPro for Switch & 3DS
-* git clone the repo
+* Install DevkitA64 for Switch homebrew and custom sysmodules. This can be done via Docker, or the standard installation method.
+* Run `dkp-pacman -S devkitARM` to install DevkitARM if it is not already. If you did this, run `echo export DEVKITARM=/opt/devkitpro/devkitARM/ >> ~/.bashrc`.
+* Clone the Atmosphère repo.
 ### building it
-* cd Atmosphere + make -> done
+* In the Atmosphere directory, run `make`.
